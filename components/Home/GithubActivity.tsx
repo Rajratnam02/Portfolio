@@ -2,29 +2,40 @@
 
 import { GitHubCalendar } from "react-github-calendar";
 
-const GithubActivity = () => {
-  const viewGithub = () => {
-    window.open("https://github.com/Rajratnam02")
-  }
+const USERNAME = "Rajratnam02";
+
+export default function GithubActivity() {
   return (
-    <div className="mt-15 w-full min-w-0 flex flex-col">
-      <div className="flex justify-between">
-        <p className="mb-6 text-3xl text-white">GitHub Activity</p>
-        <p onClick={viewGithub} className="text-sm text-gray-300 transition-colors duration-300 hover:text-accent cursor-pointer">View Profile &rarr;</p>
+    <div className="space-y-6">
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <h3 className="text-[28px] sm:text-[36px] font-bold tracking-[-0.02em] leading-none uppercase text-press-ink">
+          GitHub Activity
+        </h3>
+        <a
+          href={`https://github.com/${USERNAME}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="meta-label border border-press-ink bg-paper-white text-press-ink rounded-[20px] px-4 py-2 hover:bg-press-ink hover:text-paper-white transition-colors"
+        >
+          [VIEW PROFILE ↗]
+        </a>
       </div>
 
-      <div className="w-full min-w-0 overflow-hidden rounded-xl border border-border bg-surface p-4 md:p-6">
-        <div className="scrollbar-hide w-full overflow-x-auto ">
+      <div className="border border-press-ink bg-paper-white rounded-[20px] p-6 sm:p-8 overflow-x-auto scrollbar-hide">
+        <div className="min-w-fit flex justify-center text-press-ink">
           <GitHubCalendar
-            username="Rajratnam02"
-            blockSize={9}
-            blockMargin={3}
-            fontSize={15}
+            username={USERNAME}
+            colorScheme="light"
+            theme={{
+              light: ["#f1f1f1", "#e1e1e1", "#c5c5c5", "#525252", "#121212"],
+              dark: ["#f1f1f1", "#e1e1e1", "#c5c5c5", "#525252", "#121212"],
+            }}
+            blockSize={12}
+            blockMargin={4}
+            fontSize={12}
           />
         </div>
       </div>
     </div>
   );
-};
-
-export default GithubActivity;
+}

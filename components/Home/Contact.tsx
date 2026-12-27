@@ -1,23 +1,19 @@
-import ContactContext from "@/data/ContactData";
+"use client";
+
+import ContactData from "@/data/ContactData";
 import ContactCard from "./ContactCard";
 
-const Contact = () => {
+export default function Contact() {
   return (
-    <div className="mt-15">
-      <p className="text-3xl">Contact Me</p>
-
-      <div className="flex flex-wrap justify-between gap-5 pt-5 ">
-        {ContactContext.map((contact) => (
-          <ContactCard
-            link={contact.link}
-            icon={contact.icon}
-            key={contact.id}
-            name={contact.name}
-          />
-        ))}
-      </div>
+    <div className="flex flex-wrap items-center justify-center gap-4">
+      {ContactData.map((item) => (
+        <ContactCard
+          key={item.id}
+          name={item.name}
+          link={item.link}
+          icon={item.icon}
+        />
+      ))}
     </div>
   );
-};
-
-export default Contact;
+}

@@ -1,30 +1,44 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Inter, JetBrains_Mono, Rock_Salt } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const inter = Inter({
   subsets: ["latin"],
+  weight: ["400", "500", "700"],
+  variable: "--font-inter",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-mono-label",
+});
+
+const rockSalt = Rock_Salt({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-rock-salt",
 });
 
 export const metadata: Metadata = {
-  title: "Rajratnam | Full Stack Developer",
+  title: "Raj Ratnam — Portfolio Press Kit",
   description:
-    "A Computer Science undergraduate and Full Stack Developer building scalable web applications and real-time systems.",
+    "CS & Engineering undergraduate at IIIT Ranchi. Full-Stack Developer focused on scalable web applications and real-time systems.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${inter.variable} ${jetbrainsMono.variable} ${rockSalt.variable}`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="bg-paper-white text-press-ink antialiased selection:bg-press-ink selection:text-paper-white">
+        {children}
+      </body>
     </html>
   );
 }

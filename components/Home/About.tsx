@@ -1,25 +1,21 @@
-const About = () => {
+export default function About() {
   return (
-    <div className="mt-5 flex flex-col gap-5">
-      <p className="text-3xl">About Me</p>
-      <p className="max-w-3xl text-gray-300 leading-relaxed">
-        Hey, I&apos;m <span className="text-foreground">Raj Ratnam</span>, a Computer
-        Science & Engineering student at{" "}
-        <span className="text-foreground">IIIT Ranchi</span> and a
-        <span className="text-foreground"> Full-Stack Developer</span> focused
-        on building thoughtful, reliable software.
+    <section className="py-6 flex flex-col items-center text-center space-y-6">
+      <div className="meta-label">[01-N / INTRODUCTION]</div>
+      <p className="max-w-[720px] text-[17px] leading-[1.6] text-press-ink">
+        I&apos;m <strong>Rajratnam</strong>, a Computer Science &amp;
+        Engineering undergraduate at the Indian Institute of Information
+        Technology, Ranchi. I design and build full-stack web applications,
+        real-time collaborative tools, and scalable backend systems with a focus
+        on{" "}
+        <span
+          className="inline-block border border-press-ink rounded-[20px] px-3 py-0.5 text-[16px]"
+          style={{ fontFamily: "var(--font-rock-salt)" }}
+        >
+          clarity
+        </span>{" "}
+        and speed.
       </p>
-      <p className="max-w-3xl text-gray-300 leading-relaxed">
-        I enjoy solving{" "}
-        <span className="text-foreground">complex problems</span>, designing{" "}
-        <span className="text-foreground">scalable system architectures</span>,
-        and building{" "}
-        <span className="text-foreground">real-time web applications</span>. I
-        care about turning ideas into products that are simple, performant, and
-        built to last.
-      </p>{" "}
-    </div>
+    </section>
   );
-};
-
-export default About;
+}

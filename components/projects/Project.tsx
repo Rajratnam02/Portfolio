@@ -1,20 +1,23 @@
-import projects from "@/data/ProjectData";
+"use client";
+
+import ProjectData from "@/data/ProjectData";
 import ProjectCard from "./ProjectCard";
+import SparkleDivider from "@/components/editorial/SparkleDivider";
 
-const Project = () => {
+export default function Project() {
   return (
-    <div className="mt-30 font-coda pb-20 text-white flex flex-col items-center px-4 sm:px-6">
-      <p className="text-2xl mt-10 uppercase text-lightgrey">Projects</p>
-      <p className="mt-5 text-4xl sm:text-5xl md:text-6xl font-jim text-center">
-        Things I&apos;ve built
-      </p>
-      <p className="mt-5 text-lightgrey text-center max-w-2xl text-sm sm:text-base">
-        A selection of products built with thoughtful engineering, elegant
-        solutions, and a focus on solving meaningful problems.
-      </p>
+    <section className="max-w-[1440px] mx-auto px-5 sm:px-10 md:px-16 pt-8 pb-12 space-y-12">
+      <div className="space-y-4 text-center">
+        <div className="meta-label">[SELECTED WORKS / 2026]</div>
+        <h2 className="display-slab text-[clamp(2.5rem,7vw,5rem)]">
+          PROJECTS
+        </h2>
+      </div>
 
-      <div className="mt-15 w-full max-w-6xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-        {projects.map((project) => (
+      <SparkleDivider />
+
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {ProjectData.map((project) => (
           <ProjectCard
             key={project.id}
             src={project.Image}
@@ -27,8 +30,6 @@ const Project = () => {
           />
         ))}
       </div>
-    </div>
+    </section>
   );
-};
-
-export default Project;
+}

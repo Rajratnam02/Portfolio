@@ -1,26 +1,49 @@
-import { Dispatch, SetStateAction } from "react";
-import About from "./About";
-import Contact from "./Contact";
-import GithubActivity from "./GithubActivity";
+"use client";
+
+import type { Dispatch, SetStateAction } from "react";
+import type { Section } from "@/components/navbar/Navbar";
+import SparkleDivider from "@/components/editorial/SparkleDivider";
 import Hero from "./Hero";
-import LeetCode from "./Leetcode";
+import About from "./About";
+import LeetcodeActivity from "./LeetcodeActivity";
+import GithubActivity from "./GithubActivity";
+import Contact from "./Contact";
 
-type Section = "home" | "project" | "skill";
-
-interface HomeProps {
+export default function MainHome({
+  setIsActive,
+}: {
   setIsActive: Dispatch<SetStateAction<Section>>;
-}
-
-const MainHome = ({ setIsActive }: HomeProps) => {
+}) {
   return (
-    <div className="mt-20 mb-10 font-coda text-white w-full max-w-5xl border-2 border-famousgrey border-dashed rounded-2xl p-4 sm:p-6 md:p-10">
-      <Hero setIsActive={setIsActive} />
-      <About />
-      <LeetCode />
-      <GithubActivity />
-      <Contact />
+    <div className="w-full">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-10 md:px-16">
+        <Hero setIsActive={setIsActive} />
+        <SparkleDivider />
+        <About />
+      </div>
+
+      <div className="paper-grain w-full border-t border-b border-press-ink py-[72px] mt-[72px]">
+        <div className="max-w-[1440px] mx-auto px-5 sm:px-10 md:px-16 space-y-[72px]">
+          <section className="space-y-8">
+            <div className="meta-label text-center">[02-N / LEETCODE ACTIVITY]</div>
+            <LeetcodeActivity />
+          </section>
+
+          <SparkleDivider />
+
+          <section className="space-y-8">
+            <div className="meta-label text-center">[03-N / GITHUB CONTRIBUTIONS]</div>
+            <GithubActivity />
+          </section>
+
+          <SparkleDivider />
+
+          <section className="space-y-8">
+            <div className="meta-label text-center">[04-N / CONTACT &amp; LINKS]</div>
+            <Contact />
+          </section>
+        </div>
+      </div>
     </div>
   );
-};
-
-export default MainHome;
+}

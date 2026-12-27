@@ -2,28 +2,24 @@
 
 import type { ReactNode } from "react";
 
-interface ContactCardProps {
+export default function ContactCard({
+  link,
+  icon,
+  name,
+}: {
   link: string;
   icon: ReactNode;
   name: string;
-}
-
-const ContactCard = ({ link, icon, name }: ContactCardProps) => {
-  const handleClick = () => {
-    window.open(link, "_blank", "noopener,noreferrer");
-  };
-
+}) {
   return (
-    <div
-      onClick={handleClick}
-      className="flex-1 min-w-[120px] cursor-pointer h-12 flex rounded-lg gap-3 items-center px-5 bg-[#1C1C1E] transition-colors duration-200 hover:bg-[#2C2C2E]"
+    <a
+      href={link}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-flex items-center gap-2.5 border border-press-ink bg-paper-white text-press-ink rounded-[20px] px-5 py-2.5 text-[15px] font-medium hover:bg-press-ink hover:text-paper-white transition-colors"
     >
-      <div className="h-full flex items-center justify-center text-2xl text-white">
-        {icon}
-      </div>
-      <div className="text-white text-sm">{name}</div>
-    </div>
+      <span className="text-[18px]">{icon}</span>
+      <span>{name}</span>
+    </a>
   );
-};
-
-export default ContactCard;
+}
