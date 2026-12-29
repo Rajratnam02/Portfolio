@@ -1,7 +1,5 @@
 "use client";
 
-import type { Dispatch, SetStateAction } from "react";
-import type { Section } from "@/components/navbar/Navbar";
 import SparkleDivider from "@/components/editorial/SparkleDivider";
 import Hero from "./Hero";
 import About from "./About";
@@ -9,15 +7,11 @@ import LeetcodeActivity from "./LeetcodeActivity";
 import GithubActivity from "./GithubActivity";
 import Contact from "./Contact";
 
-export default function MainHome({
-  setIsActive,
-}: {
-  setIsActive: Dispatch<SetStateAction<Section>>;
-}) {
+export default function MainHome() {
   return (
     <div className="w-full">
       <div className="max-w-[1440px] mx-auto px-5 sm:px-10 md:px-16">
-        <Hero setIsActive={setIsActive} />
+        <Hero />
         <SparkleDivider />
         <About />
       </div>
