@@ -31,7 +31,7 @@ export default function HomePage() {
             <About />
           </div>
 
-          <div className="paper-grain w-full border-t border-b border-press-ink py-14">
+          <div className="paper-grain w-full border-t border-b border-hairline py-14">
             <div className="max-w-[1440px] mx-auto px-5 sm:px-10 md:px-16 space-y-12">
               <CodingStreaks />
               <LeetcodeActivity />
@@ -65,7 +65,7 @@ export default function HomePage() {
         {/* CONTACT */}
         <section
           id="contact"
-          className="paper-grain w-full border-t border-press-ink py-16"
+          className="paper-grain w-full border-t border-hairline py-16"
         >
           <div className="max-w-[1440px] mx-auto px-5 sm:px-10 md:px-16 space-y-8 text-center">
             <div className="meta-label text-press-ink">[GET IN TOUCH]</div>
@@ -77,7 +77,7 @@ export default function HomePage() {
         </section>
       </main>
 
-      <footer className="w-full border-t border-press-ink bg-paper-white px-6 sm:px-10 py-8">
+      <footer className="w-full border-t border-hairline bg-paper-white px-6 sm:px-10 py-8">
         <div className="max-w-[1440px] mx-auto grid grid-cols-1 sm:grid-cols-3 gap-4 items-center">
           <div className="text-[15px] font-medium leading-[1.15]">
             <div>Raj Ratnam</div>

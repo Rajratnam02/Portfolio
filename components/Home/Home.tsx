@@ -22,7 +22,7 @@ export default function MainHome({
         <About />
       </div>
 
-      <div className="paper-grain w-full border-t border-b border-press-ink py-[72px] mt-[72px]">
+      <div className="paper-grain w-full border-t border-b border-hairline py-[72px] mt-[72px]">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-10 md:px-16 space-y-[72px]">
           <section className="space-y-8">
             <div className="meta-label text-center">[02-N / LEETCODE ACTIVITY]</div>

@@ -16,7 +16,7 @@ export default function ContactCard({
       href={link}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex items-center gap-2.5 border border-press-ink bg-paper-white text-press-ink rounded-[20px] px-5 py-2.5 text-[15px] font-medium hover:bg-press-ink hover:text-paper-white transition-colors"
+      className="inline-flex items-center gap-2.5 border border-hairline bg-paper-white text-press-ink rounded-[20px] px-5 py-2.5 text-[15px] font-medium hover:bg-press-ink hover:text-paper-white transition-colors"
     >
       <span className="text-[18px]">{icon}</span>
       <span>{name}</span>

@@ -1,11 +1,12 @@
 @import "tailwindcss";
 
 @theme {
-  --color-press-ink: #121212;
-  --color-paper-white: #ffffff;
-  --color-newsprint: #f1f1f1;
-  --color-foil-gray: #e1e1e1;
-  --color-mute-gray: #c5c5c5;
+  --color-press-ink: var(--theme-ink);
+  --color-paper-white: var(--theme-paper);
+  --color-newsprint: var(--theme-newsprint);
+  --color-foil-gray: var(--theme-foil);
+  --color-mute-gray: var(--theme-mute);
+  --color-hairline: var(--theme-border);
 
   --font-helvetica-neue: "Helvetica Neue", var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-ppsupplymono: "PPSupplyMono", var(--font-mono-label), ui-monospace, SFMono-Regular, monospace;
@@ -20,11 +21,26 @@
 
 :root {
   color-scheme: light;
-  --color-press-ink: #121212;
-  --color-paper-white: #ffffff;
-  --color-newsprint: #f1f1f1;
-  --color-foil-gray: #e1e1e1;
-  --color-mute-gray: #c5c5c5;
+  --theme-ink: #121212;
+  --theme-paper: #ffffff;
+  --theme-newsprint: #f1f1f1;
+  --theme-foil: #e1e1e1;
+  --theme-mute: #c5c5c5;
+  --theme-border: #121212;
+  --grain-dot-1: rgba(18, 18, 18, 0.045);
+  --grain-dot-2: rgba(18, 18, 18, 0.03);
+}
+
+html.dark {
+  color-scheme: dark;
+  --theme-ink: #fafafa;          /* Crisp white headings */
+  --theme-paper: #161618;        /* Distinct lifted card surface */
+  --theme-newsprint: #222225;    /* Clear pill surface */
+  --theme-foil: #333338;         /* Soft pill border & divider */
+  --theme-mute: #8e8e93;         /* Muted meta text */
+  --theme-border: #2c2c30;       /* Clean dark-mode hairline */
+  --grain-dot-1: rgba(255, 255, 255, 0.03);
+  --grain-dot-2: rgba(255, 255, 255, 0.015);
 }
 
 html {
@@ -34,18 +50,28 @@ html {
 
 html,
 body {
-  background-color: var(--color-paper-white);
-  color: var(--color-press-ink);
+  background-color: var(--theme-paper);
+  color: var(--theme-ink);
   font-family: var(--font-helvetica-neue);
   overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+html.dark,
+html.dark body {
+  background-color: #09090b;     /* Deep obsidian canvas */
 }
 
 .paper-grain {
-  background-color: var(--color-newsprint);
-  background-image: radial-gradient(rgba(18, 18, 18, 0.045) 1px, transparent 0),
-    radial-gradient(rgba(18, 18, 18, 0.03) 1px, transparent 0);
+  background-color: var(--theme-newsprint);
+  background-image: radial-gradient(var(--grain-dot-1) 1px, transparent 0),
+    radial-gradient(var(--grain-dot-2) 1px, transparent 0);
   background-size: 28px 28px, 17px 17px;
   background-position: 0 0, 9px 11px;
+}
+
+html.dark .paper-grain {
+  background-color: #0f0f11;
 }
 
 .display-slab {
@@ -54,7 +80,7 @@ body {
   line-height: 0.96;
   letter-spacing: -0.04em;
   text-transform: uppercase;
-  color: var(--color-press-ink);
+  color: var(--theme-ink);
 }
 
 .meta-label {

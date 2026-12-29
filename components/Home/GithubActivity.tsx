@@ -15,13 +15,13 @@ export default function GithubActivity() {
           href={`https://github.com/${USERNAME}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="meta-label border border-press-ink bg-paper-white text-press-ink rounded-[20px] px-4 py-2 hover:bg-press-ink hover:text-paper-white transition-colors"
+          className="meta-label border border-hairline bg-paper-white text-press-ink rounded-[20px] px-4 py-2 hover:bg-press-ink hover:text-paper-white transition-colors"
         >
           [VIEW PROFILE ↗]
         </a>
       </div>
 
-      <div className="border border-press-ink bg-paper-white rounded-[20px] p-6 sm:p-8 overflow-x-auto scrollbar-hide">
+      <div className="border border-hairline bg-paper-white rounded-[20px] p-6 sm:p-8 overflow-x-auto scrollbar-hide">
         <div className="min-w-fit flex justify-center text-press-ink">
           <GitHubCalendar
             username={USERNAME}

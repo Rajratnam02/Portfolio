@@ -9,7 +9,7 @@ export default function About() {
         real-time collaborative tools, and scalable backend systems with a focus
         on{" "}
         <span
-          className="inline-block border border-press-ink rounded-[20px] px-3 py-0.5 text-[16px]"
+          className="inline-block border border-hairline rounded-[20px] px-3 py-0.5 text-[16px]"
           style={{ fontFamily: "var(--font-rock-salt)" }}
         >
           clarity

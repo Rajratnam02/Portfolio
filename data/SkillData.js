@@ -1,5 +1,19 @@
 import { TbBrandCpp } from "react-icons/tb";
-import { FaReact, FaNodeJs, FaGitAlt } from "react-icons/fa";
+import {
+  FaReact,
+  FaNodeJs,
+  FaGitAlt,
+  FaDatabase,
+  FaCode,
+  FaBrain,
+  FaRobot,
+  FaServer,
+  FaLaptopCode,
+  FaNetworkWired,
+  FaTerminal,
+  FaLayerGroup,
+  FaChartLine,
+} from "react-icons/fa";
 import {
   SiMongodb,
   SiExpress,
@@ -8,8 +22,31 @@ import {
   SiPostman,
   SiSocketdotio,
   SiGsap,
+  SiPython,
+  SiTypescript,
+  SiPostgresql,
+  SiMysql,
+  SiNextdotjs,
+  SiHtml5,
+  SiCss,
+  SiPrisma,
+  SiPytorch,
+  SiScikitlearn,
+  SiTensorflow,
+  SiKeras,
+  SiLangchain,
+  SiGooglegemini,
+  SiNumpy,
+  SiPandas,
+  SiGithub,
+  SiLinux,
+  SiUbuntu,
+  SiDocker,
+  SiFirebase,
+  SiNetlify,
 } from "react-icons/si";
 import { IoLogoFigma } from "react-icons/io5";
+import { VscVscode, VscTerminalLinux } from "react-icons/vsc";
 
 const SkillContext = [
   { name: "C++", icon: <TbBrandCpp /> },
@@ -24,6 +61,102 @@ const SkillContext = [
   { name: "Postman", icon: <SiPostman /> },
   { name: "Figma", icon: <IoLogoFigma /> },
   { name: "GSAP", icon: <SiGsap /> },
+];
+
+export const CoreSkills = [
+  { name: "Full Stack Development", icon: <FaLayerGroup /> },
+  { name: "Frontend Development", icon: <FaLaptopCode /> },
+  { name: "Backend Development", icon: <FaServer /> },
+  { name: "REST API Development", icon: <FaNetworkWired /> },
+  { name: "Real-Time Application Development", icon: <SiSocketdotio /> },
+  { name: "Data Structures & Algorithms", icon: <FaCode /> },
+  { name: "Competitive Programming", icon: <FaTerminal /> },
+  { name: "Database Design", icon: <FaDatabase /> },
+  { name: "Machine Learning", icon: <FaBrain /> },
+  { name: "Deep Learning", icon: <FaBrain /> },
+  { name: "Generative AI", icon: <FaRobot /> },
+  { name: "Large Language Models (LLMs)", icon: <SiGooglegemini /> },
+  { name: "Retrieval-Augmented Generation (RAG)", icon: <SiLangchain /> },
+  { name: "Prompt Engineering", icon: <FaRobot /> },
+  { name: "Federated Learning", icon: <FaNetworkWired /> },
+  { name: "Distributed Systems", icon: <FaServer /> },
+  { name: "Data Preprocessing", icon: <SiPandas /> },
+  { name: "Model Training & Evaluation", icon: <FaChartLine /> },
+];
+
+export const ToolGroups = [
+  {
+    category: "Languages",
+    items: [
+      { name: "C++", icon: <TbBrandCpp /> },
+      { name: "Python", icon: <SiPython /> },
+      { name: "JavaScript", icon: <SiJavascript /> },
+      { name: "TypeScript", icon: <SiTypescript /> },
+      { name: "SQL", icon: <FaDatabase /> },
+    ],
+  },
+  {
+    category: "Frontend",
+    items: [
+      { name: "React.js", icon: <FaReact /> },
+      { name: "Next.js", icon: <SiNextdotjs /> },
+      { name: "Tailwind CSS", icon: <SiTailwindcss /> },
+      { name: "HTML5", icon: <SiHtml5 /> },
+      { name: "CSS3", icon: <SiCss /> },
+      { name: "GSAP", icon: <SiGsap /> },
+      { name: "Monaco Editor", icon: <VscVscode /> },
+      { name: "Yjs", icon: <FaCode /> },
+    ],
+  },
+  {
+    category: "Backend",
+    items: [
+      { name: "Node.js", icon: <FaNodeJs /> },
+      { name: "Express.js", icon: <SiExpress /> },
+      { name: "Socket.IO", icon: <SiSocketdotio /> },
+      { name: "REST APIs", icon: <FaNetworkWired /> },
+    ],
+  },
+  {
+    category: "Databases",
+    items: [
+      { name: "MongoDB", icon: <SiMongodb /> },
+      { name: "PostgreSQL", icon: <SiPostgresql /> },
+      { name: "MySQL", icon: <SiMysql /> },
+      { name: "ChromaDB", icon: <FaDatabase /> },
+      { name: "Prisma", icon: <SiPrisma /> },
+    ],
+  },
+  {
+    category: "AI / ML",
+    items: [
+      { name: "PyTorch", icon: <SiPytorch /> },
+      { name: "Scikit-learn", icon: <SiScikitlearn /> },
+      { name: "LangChain", icon: <SiLangchain /> },
+      { name: "Google Gemini API", icon: <SiGooglegemini /> },
+      { name: "NumPy", icon: <SiNumpy /> },
+      { name: "Pandas", icon: <SiPandas /> },
+      { name: "TensorFlow", icon: <SiTensorflow />, learning: true },
+      { name: "Keras", icon: <SiKeras />, learning: true },
+    ],
+  },
+  {
+    category: "Developer Tools & Infrastructure",
+    items: [
+      { name: "Git", icon: <FaGitAlt /> },
+      { name: "GitHub", icon: <SiGithub /> },
+      { name: "Postman", icon: <SiPostman /> },
+      { name: "Figma", icon: <IoLogoFigma /> },
+      { name: "Linux", icon: <SiLinux /> },
+      { name: "Ubuntu", icon: <SiUbuntu /> },
+      { name: "Firebase", icon: <SiFirebase /> },
+      { name: "Netlify", icon: <SiNetlify /> },
+      { name: "MongoDB Atlas", icon: <SiMongodb /> },
+      { name: "VS Code", icon: <VscVscode /> },
+      { name: "WSL", icon: <VscTerminalLinux /> },
+      { name: "Docker", icon: <SiDocker />, learning: true },
+    ],
+  },
 ];
 
 export default SkillContext;

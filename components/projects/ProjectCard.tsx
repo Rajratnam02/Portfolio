@@ -22,8 +22,8 @@ export default function ProjectCard({
   techStack,
 }: ProjectCardProps) {
   return (
-    <article className="flex flex-col border border-press-ink bg-paper-white rounded-[20px] overflow-hidden">
-      <div className="relative w-full h-52 border-b border-press-ink bg-newsprint">
+    <article className="flex flex-col border border-hairline bg-paper-white rounded-[20px] overflow-hidden">
+      <div className="relative w-full h-52 border-b border-hairline bg-newsprint">
         <Image
           src={src}
           alt={title}
@@ -60,7 +60,7 @@ export default function ProjectCard({
             href={demoLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-mono text-[13px] tracking-[0.04em] uppercase border border-press-ink bg-press-ink text-paper-white rounded-[20px] px-4 py-2 hover:bg-paper-white hover:text-press-ink transition-colors"
+            className="font-mono text-[13px] tracking-[0.04em] uppercase border border-hairline bg-press-ink text-paper-white rounded-[20px] px-4 py-2 hover:bg-paper-white hover:text-press-ink transition-colors"
           >
             [LIVE ↗]
           </a>
@@ -68,7 +68,7 @@ export default function ProjectCard({
             href={github}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-mono text-[13px] tracking-[0.04em] uppercase border border-press-ink bg-paper-white text-press-ink rounded-[20px] px-4 py-2 hover:bg-press-ink hover:text-paper-white transition-colors"
+            className="font-mono text-[13px] tracking-[0.04em] uppercase border border-hairline bg-paper-white text-press-ink rounded-[20px] px-4 py-2 hover:bg-press-ink hover:text-paper-white transition-colors"
           >
             [SOURCE ↗]
           </a>

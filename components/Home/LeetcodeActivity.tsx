@@ -36,7 +36,7 @@ export default function LeetcodeActivity() {
 
   if (error) {
     return (
-      <div className="border-2 border-press-ink bg-paper-white rounded-[20px] p-8 text-center meta-label text-press-ink">
+      <div className="border-2 border-hairline bg-paper-white rounded-[20px] p-8 text-center meta-label text-press-ink">
         [UNABLE TO LOAD LEETCODE ACTIVITY]
       </div>
     );
@@ -44,7 +44,7 @@ export default function LeetcodeActivity() {
 
   if (!data) {
     return (
-      <div className="border-2 border-press-ink bg-paper-white rounded-[20px] p-8 text-center meta-label text-press-ink">
+      <div className="border-2 border-hairline bg-paper-white rounded-[20px] p-8 text-center meta-label text-press-ink">
         [LOADING LEETCODE ACTIVITY...]
       </div>
     );
@@ -67,7 +67,7 @@ export default function LeetcodeActivity() {
           href={`https://leetcode.com/u/${USERNAME}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="meta-label border border-press-ink bg-paper-white text-press-ink rounded-[20px] px-4 py-2 hover:bg-press-ink hover:text-paper-white transition-colors"
+          className="meta-label border border-hairline bg-paper-white text-press-ink rounded-[20px] px-4 py-2 hover:bg-press-ink hover:text-paper-white transition-colors"
         >
           [VIEW PROFILE ↗]
         </a>
@@ -77,7 +77,7 @@ export default function LeetcodeActivity() {
         {statItems.map((item) => (
           <div
             key={item.label}
-            className="border-2 border-press-ink bg-paper-white rounded-[20px] p-6"
+            className="border-2 border-hairline bg-paper-white rounded-[20px] p-6"
           >
             <div className="text-[36px] sm:text-[42px] font-bold tracking-[-0.03em] leading-none text-press-ink">
               {item.value}
@@ -89,7 +89,7 @@ export default function LeetcodeActivity() {
         ))}
       </div>
 
-      <div className="border-2 border-press-ink bg-paper-white rounded-[20px] p-6 sm:p-8 overflow-x-auto scrollbar-hide">
+      <div className="border-2 border-hairline bg-paper-white rounded-[20px] p-6 sm:p-8 overflow-x-auto scrollbar-hide">
         <div className="flex items-center justify-between gap-4 mb-6">
           <span className="meta-label text-press-ink">SUBMISSION ACTIVITY</span>
         </div>

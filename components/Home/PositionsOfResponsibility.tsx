@@ -33,7 +33,7 @@ export default function PositionsOfResponsibility() {
         {POSITIONS.map((item) => (
           <article
             key={item.index}
-            className="border border-press-ink bg-paper-white rounded-[20px] p-6 sm:p-8 flex flex-col justify-between gap-4"
+            className="border border-hairline bg-paper-white rounded-[20px] p-6 sm:p-8 flex flex-col justify-between gap-4"
           >
             <div className="space-y-3">
               <div className="meta-label text-press-ink/70">[{item.index} / {item.org}]</div>
