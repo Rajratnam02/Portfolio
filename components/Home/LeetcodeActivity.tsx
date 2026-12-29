@@ -36,7 +36,7 @@ export default function LeetcodeActivity() {
 
   if (error) {
     return (
-      <div className="border border-press-ink bg-paper-white rounded-[20px] p-8 text-center meta-label">
+      <div className="border-2 border-press-ink bg-paper-white rounded-[20px] p-8 text-center meta-label text-press-ink">
         [UNABLE TO LOAD LEETCODE ACTIVITY]
       </div>
     );
@@ -44,7 +44,7 @@ export default function LeetcodeActivity() {
 
   if (!data) {
     return (
-      <div className="border border-press-ink bg-paper-white rounded-[20px] p-8 text-center meta-label">
+      <div className="border-2 border-press-ink bg-paper-white rounded-[20px] p-8 text-center meta-label text-press-ink">
         [LOADING LEETCODE ACTIVITY...]
       </div>
     );
@@ -77,19 +77,19 @@ export default function LeetcodeActivity() {
         {statItems.map((item) => (
           <div
             key={item.label}
-            className="border border-press-ink bg-paper-white rounded-[20px] p-6"
+            className="border-2 border-press-ink bg-paper-white rounded-[20px] p-6"
           >
             <div className="text-[36px] sm:text-[42px] font-bold tracking-[-0.03em] leading-none text-press-ink">
               {item.value}
             </div>
-            <div className="meta-label mt-2 text-press-ink/70">
+            <div className="meta-label mt-2 text-press-ink">
               {item.label}
             </div>
           </div>
         ))}
       </div>
 
-      <div className="border border-press-ink bg-paper-white rounded-[20px] p-6 sm:p-8 overflow-x-auto scrollbar-hide">
+      <div className="border-2 border-press-ink bg-paper-white rounded-[20px] p-6 sm:p-8 overflow-x-auto scrollbar-hide">
         <div className="flex items-center justify-between gap-4 mb-6">
           <span className="meta-label text-press-ink">SUBMISSION ACTIVITY</span>
         </div>
@@ -98,8 +98,8 @@ export default function LeetcodeActivity() {
             data={data.activity}
             colorScheme="light"
             theme={{
-              light: ["#f1f1f1", "#e1e1e1", "#c5c5c5", "#525252", "#121212"],
-              dark: ["#f1f1f1", "#e1e1e1", "#c5c5c5", "#525252", "#121212"],
+              light: ["#e5e5e5", "#a3a3a3", "#666666", "#333333", "#121212"],
+              dark: ["#e5e5e5", "#a3a3a3", "#666666", "#333333", "#121212"],
             }}
             blockSize={12}
             blockMargin={4}

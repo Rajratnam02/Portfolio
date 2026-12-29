@@ -27,6 +27,11 @@
   --color-mute-gray: #c5c5c5;
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
 html,
 body {
   background-color: var(--color-paper-white);
@@ -58,7 +63,6 @@ body {
   font-size: 13px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--color-press-ink);
 }
 
 .scrollbar-hide {
